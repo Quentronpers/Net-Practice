@@ -1,6 +1,9 @@
 *This project has been created as part of the 42 curriculum by qdecross.*
 
 ## Description
+This project is my introduction to the basics of computer networking. Through this activity, I configured small-scale networks to solve networking problems and make the simulated networks function properly. I learned how to configure IP addresses, connect devices through a router, and understand the role of a gateway within a network. To complete this project, I successfully solved 10 levels of exercises through a dedicated web interface.
+
+## Instructions
 If you want to review my work or launch the interface:
 - First, download the file attached to the project's page.
 - Extract the files into any folder of your choice.

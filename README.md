@@ -1,18 +1,15 @@
 *This project has been created as part of the 42 curriculum by qdecross.*
 
 ## Description
-This project is my introduction to the basics of computer networking. Through this activity, I configured small-scale networks to solve networking problems and make the simulated networks function properly. I learned how to configure IP addresses, connect devices through a router, and understand the role of a gateway within a network. To complete this project, I successfully solved 10 levels of exercises through a dedicated web interface.
-
-## Instructions
-* First, download the file attached to the project's page.
-* Extract the files into any folder of your choice.
-* In this folder, run the `run.sh` script.
-* This shell script will launch a web server and open your preferred web browser to the dedicated interface.
-* If the `run.sh` script does not function properly, you can manually run `python3 -m http.server 49242`. 
-* Then, navigate to the URL `http://localhost:49242` in your web browser.
-* You must enter your intranet login in the training interface to use your personal configuration.
-* Export your successful configuration for each level by clicking the "Get my config" button.
-* For your final submission, exactly 10 exported configuration files (one for each level) must be placed at the root of your Git repository.
+If you want to review my work or launch the interface:
+- First, download the file attached to the project's page.
+- Extract the files into any folder of your choice.
+- In this folder, run the run.sh script.
+- This shell script will launch a web server and open your preferred web browser to the dedicated interface. 
+- If the run.sh script does not function properly, you can manually run python3 -m http.server 49242.
+- Then, navigate to the URL http://localhost:49242 in your web browser.
+- You can enter my intranet login (qdecross) in the training interface to see the configurations I worked on.
+- As required for the submission, I have placed my 10 exported configuration files (one for each level) at the root of this Git repository. 
 
 ## Resources
 To successfully complete this project, I needed to deeply understand how addressing works in a network. Key concepts I studied and their respective reference documentation include:
